@@ -1,0 +1,15 @@
+# Archivos compilados y generados por Maven
+target/
+
+# Archivos propios de IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/private/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

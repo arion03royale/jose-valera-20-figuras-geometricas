@@ -1,0 +1,194 @@
+/*
+  esto seria los estilos del css
+ Hoja de estilos sencilla para organizar visualmente el formulario
+ y la tabla de resultados de la aplicación JSP.
+ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #222222;
+    line-height: 1.5;
+    padding: 24px 16px;
+}
+
+.contenedor {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #1f4e79;
+    color: #ffffff;
+    padding: 22px 24px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.encabezado h1 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.encabezado p {
+    font-size: 14px;
+    color: #dce8f5;
+}
+
+/* Tarjetas de contenido */
+.tarjeta {
+    background-color: #ffffff;
+    border: 1px solid #d9e1ea;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+}
+
+.tarjeta h2 {
+    font-size: 18px;
+    color: #1f4e79;
+    margin-bottom: 12px;
+}
+
+.lista-reglas {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.lista-reglas li {
+    margin-bottom: 6px;
+}
+
+/* Formulario y campos */
+.rejilla-campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.campo input {
+    padding: 9px 10px;
+    border: 1px solid #b8c4d0;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #1f4e79;
+}
+
+.nota {
+    font-size: 13px;
+    color: #555555;
+    margin-bottom: 16px;
+}
+
+/* Botones */
+.botones {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primario {
+    background-color: #1f4e79;
+    color: #ffffff;
+}
+
+.btn-primario:hover {
+    background-color: #163a5c;
+}
+
+.btn-secundario {
+    background-color: #e4e9ef;
+    color: #222222;
+}
+
+.btn-secundario:hover {
+    background-color: #d1d9e2;
+}
+
+/* Resultados y errores */
+.etiqueta-figura {
+    color: #146c43;
+}
+
+.resumen-valores {
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #444444;
+}
+
+.tabla-resultados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabla-resultados th,
+.tabla-resultados td {
+    border: 1px solid #d9e1ea;
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.tabla-resultados th {
+    background-color: #eef3f8;
+    color: #1f4e79;
+}
+
+.tarjeta-error {
+    border-left: 5px solid #c0392b;
+}
+
+.tarjeta-error h2 {
+    color: #c0392b;
+}
+
+/* Pie de página */
+.pie {
+    text-align: center;
+    font-size: 13px;
+    color: #666666;
+    margin-top: 10px;
+}
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 540px) {
+    .rejilla-campos {
+        grid-template-columns: 1fr;
+    }
+}
